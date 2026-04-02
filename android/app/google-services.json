@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "798966415930",
+    "firebase_url": "https://admit-ai-aliyanur-default-rtdb.firebaseio.com",
+    "project_id": "admit-ai-aliyanur",
+    "storage_bucket": "admit-ai-aliyanur.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:798966415930:android:567dfc2ba5955902e36b03",
+        "android_client_info": {
+          "package_name": "com.example.admitai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJWx5hbaAG3bPVwdv6A2O4Yt31I72PLSM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

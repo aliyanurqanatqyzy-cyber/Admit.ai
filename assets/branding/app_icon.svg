@@ -1,0 +1,17 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1024" height="1024" fill="#103767"/>
+
+  <g transform="translate(0,10)">
+    <path d="M330 570L512 700L694 570V452" stroke="#8BDD00" stroke-width="88" stroke-linecap="square" stroke-linejoin="miter"/>
+    <path d="M330 570V452" stroke="#8BDD00" stroke-width="88" stroke-linecap="square" stroke-linejoin="miter"/>
+
+    <path fill-rule="evenodd" clip-rule="evenodd"
+      d="M512 234L736 368L512 506L288 368L512 234ZM512 316L609 374L512 434L415 374L512 316Z"
+      fill="white"/>
+    <path d="M462 320L642 428L584 468L404 360L462 320Z" fill="white"/>
+
+    <path d="M334 380V620" stroke="white" stroke-width="16" stroke-linecap="round"/>
+    <circle cx="334" cy="620" r="16" fill="white"/>
+    <path d="M334 638L312 744H356L334 638Z" fill="white"/>
+  </g>
+</svg>
